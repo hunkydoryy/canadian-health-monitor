@@ -5,11 +5,23 @@
     <link>https://raw.githubusercontent.com/hunkydoryy/canadian-health-monitor/main/digest.xml</link>
     <description>Weekly Canadian EMR, EHR, digital health, privacy, cybersecurity, CIHI, Infoway, and regulatory updates.</description>
     <language>en-ca</language>
-    <lastBuildDate>Mon, 09 Nov 2026 22:52:51 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 16 Nov 2026 22:44:38 +0000</lastBuildDate>
     <item>
-      <title>Weekly Canadian Health Monitor Digest - 2026-11-09</title>
+      <title>Weekly Canadian Health Monitor Digest - 2026-11-16</title>
       <link>https://raw.githubusercontent.com/hunkydoryy/canadian-health-monitor/main/digest.xml</link>
       <description>Top updates
+
+- Canada is spending more than ever on health care. Are we getting our money's worth?
+  Source: CBC Health
+  Published: Sun, 15 Nov 2026 04:00:00 EST
+  Matched keywords: CIHI, health information
+  Link: https://www.cbc.ca/news/health/canada-health-care-spending-9.7419956?cmp=rss
+
+- Change of direction advised for Infoway
+  Source: Canadian Healthcare Technology
+  Published: Wed, 11 Nov 2026 00:07:33 +0000
+  Matched keywords: Infoway, Canada Health Infoway, PrescribeIT
+  Link: https://www.canhealth.com/2026/11/11/change-of-direction-advised-for-infoway/
 
 - Critics warn of health data privacy concerns as Ottawa ramps up AI strategy
   Source: CBC Health
@@ -21,51 +33,9 @@
   Source: Digital Health Canada
   Published: Thu, 05 Nov 2026 18:31:59 +0000
   Matched keywords: digital health
-  Link: https://digitalhealthcanada.com/what-cant-we-solve-alone-chief-brings-new-voices-to-the-executive-conversation/
-
-- Putting Learning Health Systems to the Test
-  Source: Digital Health Canada
-  Published: Fri, 30 Oct 2026 15:14:19 +0000
-  Matched keywords: digital health
-  Link: https://digitalhealthcanada.com/putting-learning-health-systems-to-the-test/
-
-- Why Digital Health Starts with People: Dr. Samira Rahimi’s Leadership Vision
-  Source: Digital Health Canada
-  Published: Fri, 30 Oct 2026 13:30:00 +0000
-  Matched keywords: digital health
-  Link: https://digitalhealthcanada.com/why-digital-health-starts-with-people-dr-samira-rahimis-leadership-vision/
-
-- Is the time right for a made-in-Canada EHR, using the latest AI technologies?
-  Source: Canadian Healthcare Technology
-  Published: Fri, 30 Oct 2026 00:10:07 +0000
-  Matched keywords: EHR
-  Link: https://www.canhealth.com/2026/10/30/is-the-time-right-for-a-made-in-canada-ehr-using-the-latest-ai-technologies/
-
-- What Health System Teams Should Ask Before Using AI to Build Their First Digital Health Tool
-  Source: Digital Health Canada
-  Published: Thu, 29 Oct 2026 18:41:46 +0000
-  Matched keywords: digital health
-  Link: https://digitalhealthcanada.com/what-health-system-teams-should-ask-before-using-ai-to-build-their-first-digital-health-tool/
-
-- News release: Canada’s federal, provincial, and territorial privacy commissioners and ombuds call for the responsible use of artificial intelligence in health and health research
-  Source: Office of the Privacy Commissioner of Canada - News
-  Published: Thu, 29 Oct 26 00:00:00 -0500
-  Matched keywords: privacy, health
-  Link: https://www.priv.gc.ca/en/opc-news/news-and-announcements/2026/nr-c_261029/
-
-- EP30: Why Health Data Needs to be Human
-  Source: Digital Health Canada
-  Published: Wed, 28 Oct 2026 13:52:22 +0000
-  Matched keywords: electronic medical record, digital health, health data
-  Link: https://digitalhealthcanada.com/ep30-why-health-data-needs-to-be-human/
-
-- Stakeholders shared, CIHI listened: How stakeholder input is shaping CIHI’s work
-  Source: Canadian Institute for Health Information
-  Published: October 27, 2026
-  Matched keywords: CIHI
-  Link: https://www.cihi.ca/en/news/stakeholders-shared-cihi-listened-how-stakeholder-input-is-shaping-cihis-work</description>
-      <pubDate>Mon, 09 Nov 2026 22:52:51 +0000</pubDate>
-      <guid isPermaLink="false">weekly-digest-2026-11-09</guid>
+  Link: https://digitalhealthcanada.com/what-cant-we-solve-alone-chief-brings-new-voices-to-the-executive-conversation/</description>
+      <pubDate>Mon, 16 Nov 2026 22:44:38 +0000</pubDate>
+      <guid isPermaLink="false">weekly-digest-2026-11-16</guid>
     </item>
   </channel>
 </rss>
