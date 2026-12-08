@@ -5,11 +5,23 @@
     <link>https://raw.githubusercontent.com/hunkydoryy/canadian-health-monitor/main/digest.xml</link>
     <description>Weekly Canadian EMR, EHR, digital health, privacy, cybersecurity, CIHI, Infoway, and regulatory updates.</description>
     <language>en-ca</language>
-    <lastBuildDate>Tue, 01 Dec 2026 03:34:33 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 02:47:30 +0000</lastBuildDate>
     <item>
-      <title>Weekly Canadian Health Monitor Digest - 2026-12-01</title>
+      <title>Weekly Canadian Health Monitor Digest - 2026-12-08</title>
       <link>https://raw.githubusercontent.com/hunkydoryy/canadian-health-monitor/main/digest.xml</link>
       <description>Top updates
+
+- It’s in the chart. Can the next care team find it?
+  Source: Digital Health Canada
+  Published: Mon, 07 Dec 2026 20:36:13 +0000
+  Matched keywords: digital health
+  Link: https://digitalhealthcanada.com/its-in-the-chart/
+
+- Healthcare AI Readiness Assessment: What to Check Before Moving to Production
+  Source: Digital Health Canada
+  Published: Wed, 02 Dec 2026 22:45:10 +0000
+  Matched keywords: digital health
+  Link: https://digitalhealthcanada.com/healthcare-ai-readiness-assessment/
 
 - EP31: Teams Transforming Care (Digital Health Canada Awards Showcase)
   Source: Digital Health Canada
@@ -17,49 +29,13 @@
   Matched keywords: digital health
   Link: https://digitalhealthcanada.com/ep31-teams-transforming-care/
 
-- 82% of nicotine pouches, some vaping liquids in Canada may be illegal: report
-  Source: Global News Health
-  Published: Sun, 29 Nov 2026 14:11:38 +0000
-  Matched keywords: regulation, health
-  Link: https://globalnews.ca/news/12170566/nicotine-pouches-vaping-liquids-illegal-products-report/
-
-- Majority of Nova Scotians have opted in to race-based health data project — what will it tell us?
-  Source: CBC Health
-  Published: Fri, 27 Nov 2026 05:00:00 EST
-  Matched keywords: health data
-  Link: https://www.cbc.ca/news/canada/nova-scotia/majority-of-nova-scotians-have-opted-in-to-race-based-health-data-project-what-will-it-tell-us-9.7435742?cmp=rss
-
-- Black and Latin American people, those with low-incomes, less likely to have a family doctor: report
-  Source: CBC Health
-  Published: Thu, 26 Nov 2026 13:47:08 EST
-  Matched keywords: health information
-  Link: https://www.cbc.ca/news/health/black-latin-american-low-income-family-doctor-data-cihi-9.7437102?cmp=rss
-
 - Clinical and Digital Are Not Separate: Dr. Chandi Chandrasena on the Future of Healthcare
   Source: Digital Health Canada
   Published: Thu, 26 Nov 2026 16:34:30 +0000
   Matched keywords: digital health
-  Link: https://digitalhealthcanada.com/clinical-and-digital-are-not-separate-dr-chandi-chandrasena-on-the-future-of-healthcare/
-
-- 3 in 4 Canadians can’t see their family doctor within a day, report finds
-  Source: Global News Health
-  Published: Thu, 26 Nov 2026 16:30:49 +0000
-  Matched keywords: health information
-  Link: https://globalnews.ca/news/12167321/primary-care-doctors-cihi/
-
-- Peterborough awarded HIMSS EMRAM Level 6
-  Source: Canadian Healthcare Technology
-  Published: Wed, 25 Nov 2026 00:10:34 +0000
-  Matched keywords: electronic medical record
-  Link: https://www.canhealth.com/2026/11/25/peterborough-awarded-himss-emram-level-6/
-
-- Leadership for a changing health system
-  Source: Digital Health Canada
-  Published: Fri, 20 Nov 2026 17:46:30 +0000
-  Matched keywords: digital health
-  Link: https://digitalhealthcanada.com/care-ai-survey/</description>
-      <pubDate>Tue, 01 Dec 2026 03:34:33 +0000</pubDate>
-      <guid isPermaLink="false">weekly-digest-2026-12-01</guid>
+  Link: https://digitalhealthcanada.com/clinical-and-digital-are-not-separate-dr-chandi-chandrasena-on-the-future-of-healthcare/</description>
+      <pubDate>Tue, 08 Dec 2026 02:47:30 +0000</pubDate>
+      <guid isPermaLink="false">weekly-digest-2026-12-08</guid>
     </item>
   </channel>
 </rss>
